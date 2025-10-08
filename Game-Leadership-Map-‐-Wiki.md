@@ -1,6 +1,4 @@
-# Game Leadership Map - Wiki
-
-Welcome to the comprehensive wiki for the Game Leadership Map project! This documentation covers everything from technical details to usage guides and contribution guidelines.
+Welcome to the wiki for the Game Leadership Map project! This documentation covers everything from technical details to usage guides and contribution guidelines.
 
 ## 📚 Table of Contents
 
